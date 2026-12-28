@@ -317,6 +317,8 @@ def main():
                 # Update File
                 with open(identifiers[i], 'w') as file:
                     file.write(updated_md_text)
+                    if md_text.endswith('\n'):
+                        file.write('\n')
 
         else:
             print('\n'.join(toc_lines) + '\n')
